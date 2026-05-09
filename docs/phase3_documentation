@@ -1,0 +1,48 @@
+# Ngisizeni Public Hospital Database System
+
+## CMPG311 Phase 3 – Physical Database Design
+
+This repository contains the Phase 3 physical database implementation for the Ngisizeni Public Hospital Database System.
+
+The project was developed using Oracle SQL and Oracle SQL Developer. It implements a hospital database system that manages patients, doctors, staff, appointments, admissions, wards, beds, transfers, treatments, prescriptions, medication, suppliers, invoices, payments, staff availability, and patient feedback.
+
+---
+
+## Project Overview
+
+The purpose of this database system is to improve hospital data management by centralising key hospital operations into one relational database.
+
+The database supports:
+
+- Patient registration and medical records
+- Doctor and staff management
+- Appointment scheduling
+- Ward and bed management
+- Patient admissions and discharges
+- Patient transfers
+- Treatment and prescription tracking
+- Medication inventory and supplier tracking
+- Billing, invoices, and payments
+- Patient feedback and resolution tracking
+- Staff schedule and availability tracking
+
+---
+
+## Technologies Used
+
+- Oracle Database
+- Oracle SQL Developer
+- SQL
+- PL/SQL
+
+---
+
+## Repository Structure
+
+```text
+sql/
+  phase3_final.sql
+
+docs/
+  phase3_documentation.md
+

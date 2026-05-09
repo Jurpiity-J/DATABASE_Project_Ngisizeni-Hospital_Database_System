@@ -1,0 +1,19 @@
+# Oracle / SQL Developer local files
+*.log
+*.tmp
+*.bak
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Environment / secrets
+.env
+*.env
+
+# Exported database files
+*.dmp
+*.dump
+
+# Large generated files
+*.zip
